@@ -444,7 +444,7 @@ git commit -m "Initial VMMS project"
 Connect remote repository:
 
 ```powershell
-git remote add origin https://github.com/your-username/your-repo-name.git
+git remote add origin https://muhammad-ahmed-ssuet.github.io
 git branch -M main
 git push -u origin main
 ```
